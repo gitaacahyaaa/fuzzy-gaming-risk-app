@@ -74,7 +74,7 @@ Aggregates the active output membership areas and computes a crisp risk score wi
 ## Run Locally
 
 ```bash
-git clone https://github.com/<your-username>/fuzzy-gaming-risk-app.git
+git clone https://github.com/gitaacahyaaa//fuzzy-gaming-risk-app.git
 cd fuzzy-gaming-risk-app
 
 python -m venv .venv
